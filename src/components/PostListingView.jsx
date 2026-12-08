@@ -18,7 +18,7 @@ export function PostListingView({ photoChoices, onCreate, onCancel }) {
     laundry: 'In-unit washer/dryer',
     parking: 'Street parking',
     petsAllowed: true,
-    petPolicy: 'Cats and small dogs ok ($35/mo)',
+    petPolicy: 'Cats and small dogs ok (Rs. 35/mo)',
     utilities: 'Water and trash included',
     ownerName: '',
     description: '',
@@ -172,7 +172,7 @@ export function PostListingView({ photoChoices, onCreate, onCancel }) {
         <div className="form-grid-3">
           <div>
             <label className="field-label" htmlFor="post-rent">
-              Monthly rent ($)
+              Monthly rent (Rs.)
             </label>
             <input
               id="post-rent"

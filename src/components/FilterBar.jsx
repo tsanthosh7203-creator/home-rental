@@ -68,10 +68,10 @@ export function FilterBar({ filters, onChange }) {
         aria-label="Filter by maximum monthly rent"
       >
         <option value="any">Any price</option>
-        <option value="1800">Up to $1,800</option>
-        <option value="2400">Up to $2,400</option>
-        <option value="3000">Up to $3,000</option>
-        <option value="3800">Up to $3,800</option>
+        <option value="1800">Up to Rs. 1,800</option>
+        <option value="2400">Up to Rs. 2,400</option>
+        <option value="3000">Up to Rs. 3,000</option>
+        <option value="3800">Up to Rs. 3,800</option>
       </select>
 
       <label className={`pet-toggle ${filters.petsOnly ? 'is-checked' : ''}`}>

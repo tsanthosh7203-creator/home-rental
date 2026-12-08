@@ -1,12 +1,10 @@
 /**
- * Formats a numeric monthly rent as USD without decimal places.
+ * Formats a numeric monthly rent in Rs. without decimal places.
  */
 export function formatCurrency(amount) {
-  return new Intl.NumberFormat('en-US', {
-    style: 'currency',
-    currency: 'USD',
+  return `Rs. ${new Intl.NumberFormat('en-IN', {
     maximumFractionDigits: 0,
-  }).format(amount);
+  }).format(amount)}`;
 }
 
 /**

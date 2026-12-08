@@ -92,7 +92,7 @@ export function SavedView({
                 <tr>
                   <th>Rent / sq ft</th>
                   {savedListings.map((item) => (
-                    <td key={item.id}>${(item.rent / item.sqft).toFixed(2)}</td>
+                    <td key={item.id}>Rs. {(item.rent / item.sqft).toFixed(2)}</td>
                   ))}
                 </tr>
                 <tr>
